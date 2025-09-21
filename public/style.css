@@ -1,0 +1,118 @@
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #b71c1c;
+    color: #fff;
+    padding-top: 60px;
+    transition: all 0.3s;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 20px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.3s;
+    font-weight: 500;
+}
+
+.sidebar a:hover {
+    background: #ff5252;
+    color: #fff;
+}
+
+.sidebar a.active {
+    background: #d32f2f;
+    font-weight: 600;
+}
+
+/* Main content next to sidebar */
+.main-content {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* Cards */
+.card {
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    background: linear-gradient(135deg, #f44336, #ff7961);
+    color: #fff;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.card h5 {
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-danger {
+    background: #d32f2f;
+    border: none;
+    transition: all 0.3s;
+}
+
+.btn-danger:hover {
+    background: #ff5252;
+    transform: scale(1.05);
+}
+
+/* Table */
+.table {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #b71c1c;
+    color: #fff;
+}
+
+.table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.table tr:hover {
+    background: #ffe5e5;
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1050;
+    animation: slideIn 0.5s forwards;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* Chart container */
+#registrationChart {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
